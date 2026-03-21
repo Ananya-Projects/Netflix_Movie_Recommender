@@ -79,7 +79,8 @@ vectors = cv.fit_transform(movies['tags']).toarray()
 similarity = cosine_similarity(vectors)
 
 # TMDB API Key
-API_KEY = "d6c512e7f02835766d7149a7c80624ec"
+# API_KEY = "d6c512e7f02835766d7149a7c80624ec"
+API_KEY = st.secrets["API_KEY"]
 
 # Fetch poster
 def fetch_poster(movie_id):
